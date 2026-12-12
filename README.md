@@ -9,6 +9,7 @@ pinned versions and hashes, runs `nix flake check`, and pushes to `main`.
 | Package | Source |
 | ------- | ------ |
 | `go`    | Latest Go patch release, built from source with nixpkgs' `go_latest` derivation and patches |
+| `go-dist` | The same Go release as `go`, go.dev's unpatched binary build, for release binaries that must run outside Nix (no `/nix/store` paths for `/etc/services`, zoneinfo or the loader) |
 
 Systems: `x86_64-linux`, `aarch64-linux`, `aarch64-darwin`.
 
